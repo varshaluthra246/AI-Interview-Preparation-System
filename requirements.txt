@@ -1,1 +1,4 @@
-pandas streamlit matplotlib scikit-learn
+pandas
+streamlit
+matplotlib
+scikit-learn
