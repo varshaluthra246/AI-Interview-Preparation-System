@@ -124,7 +124,7 @@ elif menu == "Dashboard":
         st.subheader("Topic Performance")
         
         fig, ax = plt.subplots(figsize = (5, 2.5))
-        ax.bar(df['Topic'], df['Scores'])
+        ax.bar(df['Topic'], df['Scores'], color='orange')
         plt.xticks(rotation=20)
         st.pyplot(fig)
 
