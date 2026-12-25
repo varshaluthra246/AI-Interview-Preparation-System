@@ -73,24 +73,31 @@ This system helps students:
 
 # 🏠 Home Dashboard
 
-<img width="1918" height="886" alt="img1" src="https://github.com/user-attachments/assets/71fdd8fe-bbfc-4aae-bdc6-d0c039592a29" />
+<img width="1918" height="886" alt="img1" src="https://github.com/user-attachments/assets/5cbe59a7-b834-4ad4-bc98-207295477424" />
+
 
 # 📊 Student Profile
 
-<img width="1920" height="679" alt="img2" src="https://github.com/user-attachments/assets/c9d8a6e2-739d-499e-957d-34813ff24704" />
+<img width="1920" height="649" alt="img2" src="https://github.com/user-attachments/assets/49f8b808-d0ad-4eb5-946e-2dd6bbca1cfb" />
+
 
 # 🧠 Skill Assesment
 
-<img width="1920" height="814" alt="img3" src="https://github.com/user-attachments/assets/5d2ff994-e6ee-4030-8128-f7066ef7c2f9" />
+<img width="1920" height="788" alt="img3" src="https://github.com/user-attachments/assets/60d07076-30bb-4d19-90f6-40e884a2f57d" />
+
 
 # 💡 Interview Question Generator
 
-<img width="1920" height="555" alt="img4" src="https://github.com/user-attachments/assets/0fbaabb2-275d-41d1-8c34-8b24a5e1e130" />
+<img width="1920" height="796" alt="img4" src="https://github.com/user-attachments/assets/165bead9-a7bb-4026-ab1f-1fd4ceffb84f" />
+
+# Progress Tracker
+
+<img width="1920" height="774" alt="img6" src="https://github.com/user-attachments/assets/4212a496-b1cb-48d4-9029-89804d09b51b" />
+
 
 # Dashboard 
 
-<img width="1916" height="798" alt="img6" src="https://github.com/user-attachments/assets/dc1a1e20-0dfc-4b18-a165-2cd1043a1109" />
-
+<img width="1920" height="824" alt="img5" src="https://github.com/user-attachments/assets/a10f04c5-fbe2-45d3-bfc1-b10f0acaa024" />
 
 # 🚀 Getting Started
 
@@ -161,13 +168,13 @@ The AI system currently supports:
        
 # 📈 Student Analytics Features
 
-✅ Average Score Calculation
-✅ Weak Topic Detection
-✅ Strong Topic Analysis
-✅ AI Learning Roadmap
-✅ Interview Readiness Prediction
-✅ Topic Performance Visualization
-✅ Personalized Preparation Guidance
+✅ Average Score Calculation <br>
+✅ Weak Topic Detection <br>
+✅ Strong Topic Analysis <br>
+✅ AI Learning Roadmap<br>
+✅ Interview Readiness Prediction<br>
+✅ Topic Performance Visualization<br>
+✅ Personalized Preparation Guidance<br>
 
 # 🛠️ Tech Stack
 
@@ -204,13 +211,13 @@ The AI system currently supports:
 
 # 📂 Project Structure
 
-ai-interview-preparation-system/
-│
-├── app.py
-├── questions.json
-├── requirements.txt
-├── README.md
-└── .gitignore
+ai-interview-preparation-system/<br>
+│<br>
+├── app.py<br>
+├── questions.json<br>
+├── requirements.txt<br>
+├── README.md<br>
+└── .gitignore<br>
 
 ## 📊 Machine Learning Model
 
