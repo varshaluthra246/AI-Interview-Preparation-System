@@ -7,6 +7,150 @@ import json
 
 st.set_page_config(page_title="AI Interview Preparation System", layout="wide")
 
+# Professional UI Theme
+st.markdown("""
+<style>
+
+/* Main background */
+.stApp {
+    background-color: #F4F6FB;
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    color: #17233D;
+}
+
+/* Main content */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #111C35 0%,
+        #1E3155 100%
+    );
+}
+
+section[data-testid="stSidebar"] * {
+    color: #FFFFFF !important;
+}
+
+/* Main heading */
+h1 {
+    color: #17233D !important;
+    font-size: 2.35rem !important;
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+h2, h3 {
+    color: #243B64 !important;
+    font-weight: 700 !important;
+}
+
+/* Paragraphs */
+p, label {
+    color: #475569;
+    font-size: 15px;
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(30, 41, 59, 0.05);
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #64748B !important;
+    font-weight: 600;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #6D5AE6 !important;
+    font-weight: 800;
+}
+
+/* Buttons */
+.stButton > button {
+    background: linear-gradient(
+        90deg,
+        #6656D9,
+        #8B5CF6
+    );
+    color: white !important;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 24px;
+    font-weight: 700;
+    transition: 0.3s;
+    box-shadow: 0 4px 12px rgba(109, 90, 230, 0.2);
+}
+
+.stButton > button:hover {
+    background: linear-gradient(
+        90deg,
+        #5141C5,
+        #7044D8
+        color: white !important;
+    );
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(109, 90, 230, 0.3);
+}
+
+/* Input fields */
+.stTextInput input,
+.stSelectbox div[data-baseweb="select"],
+.stTextArea textarea {
+    border-radius: 9px;
+    border: 1px solid #CBD5E1;
+}
+
+/* Slider */
+.stSlider [data-baseweb="slider"] {
+    color: #7257E8;
+}
+
+/* Information boxes */
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+    border: none;
+}
+
+/* Dataframes */
+div[data-testid="stDataFrame"] {
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Dividers */
+hr {
+    border-color: #E2E8F0;
+}
+
+/* Radio navigation */
+section[data-testid="stSidebar"] div[role="radiogroup"] {
+    gap: 10px;
+}
+
+section[data-testid="stSidebar"] div[role="radio"] {
+    background: rgba(255,255,255,0.06);
+    border-radius: 8px;
+    padding: 9px;
+}
+
+</style>
+""", unsafe_allow_html=True)
+
+# Read question bank
+with open("questions.json", "r") as file:
+    question_bank = json.load(file)
+
 #read question.json file
 
 with open("questions.json","r") as file:
@@ -27,57 +171,60 @@ if 'student_name' not in st.session_state:
 if 'role' not in st.session_state:
     st.session_state.student_name = ""
 
+
 if menu == "Home":
+
     st.markdown("""
-    <style>
-    div[data-testid="stAlert"] {
-        background-color: #E6D6FF !important;
-        border: 1px solid #A855F7 !important;
-        border-radius: 10px !important;
-    }
+    <div style="
+        background: linear-gradient(120deg,#ffffff,#ffffff,#7257E8);
+        padding: 40px;
+        border-radius: 18px;
+        margin-bottom: 25px;
+    ">
+        <h1 style="color:white !important;
+        font-size:36px !important;">
+            Welcome to AI Interview Preparation 🚀
+        </h1>
 
-    div[data-testid="stAlert"] p {
-        color: #4B0082 !important;
-    }
-
-    div[data-testid="stAlert"] svg {
-        fill: #6B21A8 !important;
-    }
-    </style>
+       
+    </div>
     """, unsafe_allow_html=True)
-    st.title("AI Interview Preparation System")
 
-    st.markdown("""
-    ### Crack Technical Interviews with AI-Powered Analysis
-
-    Analyze your coding skills, detect weak areas, generate interview questions, and build a smart roadmap.
-    """)
+    st.subheader("📊 Platform Overview")
 
     col1, col2, col3 = st.columns(3)
 
-    col1.metric("Student Practicing", "100+")
+    col1.metric("Students Practicing", "100+")
     col2.metric("Questions Available", "500+")
     col3.metric("Success Rate", "87%+")
 
     st.divider()
-    
-    st.subheader(" 🎯 What this system can do? ")
+
+    st.subheader("✨ Explore Your Preparation Tools")
 
     col1, col2 = st.columns(2)
 
     with col1:
-        st.info("📊 Skill Assessment")
-        st.info("⚠️ Weak Topic Detection")
-        st.info("🗺️ AI Learning Roadmap")
+        st.info("📊 **Skill Assessment**\n\n"
+                "Evaluate your technical knowledge.")
+        st.info("⚠️ **Weak Topic Detection**\n\n"
+                "Identify topics that need improvement.")
+        st.info("🗺️ **AI Learning Roadmap**\n\n"
+                "Build a structured learning plan.")
 
     with col2:
-        st.info("💡 Interview Questions")
-        st.info("📈 Progress Tracking")
-        st.info("🤖 AI Readiness Prediction")
+        st.info("💡 **Interview Questions**\n\n"
+                "Practice questions by difficulty.")
+        st.info("📈 **Progress Tracking**\n\n"
+                "Monitor your learning progress.")
+        st.info("🤖 **Readiness Prediction**\n\n"
+                "Estimate your interview readiness.")
 
     st.divider()
 
-    st.success("Start Your Preparation Journey Today")
+    st.success(
+        "🎯 Your placement preparation journey starts here!"
+    )
 
 elif menu == "Student Profile":
     st.title("Student Profile")
