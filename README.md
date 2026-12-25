@@ -1,18 +1,16 @@
 # 🤖 AI Interview Preparation System
 
-🔥 Build AI-powered Interview Preparation System using Python, Machine Learning & Streamlit in just one project!
-
-#  Project Overview
+#  🔥 Project Overview
 
 An intelligent AI-powered Interview Preparation System built using Python, Machine Learning, Scikit-learn & Streamlit.
 
 This system helps students:
 
-✅ Analyze technical skills
-✅ Detect weak & strong topics
-✅ Generate interview questions
-✅ Create AI-based learning roadmaps
-✅ Predict interview readiness using Machine Learning
+✅ Analyze technical skills <br>
+✅ Detect weak & strong topics <br>
+✅ Generate interview questions <br>
+✅ Create AI-based learning roadmaps <br>
+✅ Predict interview readiness using Machine Learning <br>
 
 # ✨ Features
 # 📊 Smart Analytics Dashboard
@@ -91,7 +89,8 @@ This system helps students:
 
 # Dashboard 
 
-<img width="1920" height="874" alt="img5" src="https://github.com/user-attachments/assets/87d55ddc-6cb4-4a37-b47e-f228676a3731" />
+<img width="1916" height="798" alt="img6" src="https://github.com/user-attachments/assets/dc1a1e20-0dfc-4b18-a165-2cd1043a1109" />
+
 
 # 🚀 Getting Started
 
