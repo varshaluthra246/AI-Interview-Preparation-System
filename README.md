@@ -4,6 +4,8 @@
 
 An intelligent AI-powered Interview Preparation System built using Python, Machine Learning, Scikit-learn & Streamlit.
 
+<a href = "https://ai-interview-prep-system.streamlit.app/">LIVE PROJECT</a>
+
 This system helps students:
 
 ✅ Analyze technical skills <br>
